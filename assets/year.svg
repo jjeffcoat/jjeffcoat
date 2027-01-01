@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="108" viewBox="0 0 760 108" role="img" aria-labelledby="title">
+  <title id="title">2026 in progress — day 365 of 365 — 100.00%</title>
+  <defs>
+    <linearGradient id="fill">
+      <stop stop-color="#08edff"/><stop offset=".6" stop-color="#488aff"/><stop offset="1" stop-color="#ff21bf"/>
+    </linearGradient>
+    <pattern id="grid" width="14" height="24" patternUnits="userSpaceOnUse">
+      <path d="M12 0h2v24h-2z" fill="#050625"/>
+    </pattern>
+  </defs>
+  <rect width="760" height="108" fill="#050625"/>
+  <rect x="5" y="5" width="750" height="98" stroke="#2176f5" stroke-width="2" fill="none"/>
+  <g font-family="monospace" font-weight="bold" font-size="22">
+    <text x="30" y="41" fill="#08edff">2026 IN PROGRESS</text>
+    <text x="380" y="41" text-anchor="middle" fill="white">DAY 365 / 365</text>
+    <text x="730" y="41" text-anchor="end" fill="#ff57cf">100.00%</text>
+  </g>
+  <g transform="translate(30 57)">
+    <rect width="700" height="24" fill="#212952"/>
+    <rect width="700.00" height="24" fill="url(#fill)"/>
+    <rect width="700" height="24" fill="url(#grid)"/>
+  </g>
+</svg>

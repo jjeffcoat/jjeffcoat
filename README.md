@@ -13,6 +13,8 @@ Tinkerer, gamer, pianist, and nostalgic nerd. Somewhere between a modern API and
 
 By day, I’m a ServiceNow Product Manager. After hours, you’ll usually find me at the piano, playing a video game, or figuring out how to automate something that probably didn’t need automating in the first place.
 
+![Year in Progress — updated daily in Eastern time](assets/year.svg)
+
 ## 📞 Currently dialed into
 
 - **[The Night Shift BBS](https://bbs.liljoe.games/)** — I used to spend weekends at a friend’s house dialing into BBSes and playing door games until sunrise. These days I’m the sysop. Look for **Night Rider** when you call.
